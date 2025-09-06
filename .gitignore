@@ -1,0 +1,26 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Build artifacts (e.g., Maven, Gradle)
+target/
+build/
+.gradle/
+*.jar
+*.war
+*.ear
+*.class
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+temp/
+
+# Other common exclusions
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
